@@ -1,0 +1,265 @@
+/* Contact page — public-warning broadside.
+   Shared tokens come from style.css; scoped fallbacks keep this page stable. */
+
+.contact-page {
+    --paper: #f1ebda;
+    --paper-soft: #e4dac1;
+    --ink: #11160f;
+    --green: #103d1d;
+    --amber: #e8b53a;
+    --alert: #c93a1b;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: "Spectral", Georgia, "Times New Roman", serif;
+}
+
+.contact-page *,
+.contact-page *::before,
+.contact-page *::after {
+    box-sizing: border-box;
+}
+
+.contact-broadside {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(2.2rem, 5vw, 4.5rem);
+    width: 100%;
+    max-width: 86rem;
+    margin-inline: auto;
+    padding-top: clamp(2.75rem, 6.5vw, 6.5rem);
+    padding-right: clamp(1.5rem, 4.5vw, 4.5rem);
+    padding-bottom: clamp(3.25rem, 7vw, 7rem);
+    padding-left: clamp(2.1rem, 6.5vw, 6.5rem);
+}
+
+/* Left hazard rail */
+.contact-broadside::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: clamp(7px, 0.8vw, 12px);
+    background: repeating-linear-gradient(
+        135deg,
+        var(--alert) 0 9px,
+        var(--ink) 9px 18px
+    );
+}
+
+/* Right amber strip */
+.contact-broadside::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: clamp(8px, 1.4vw, 20px);
+    background: var(--amber);
+}
+
+.contact-title {
+    margin: 0;
+    padding: 0;
+    font-family: "Anton", Impact, "Arial Narrow", Haettenschweiler, sans-serif;
+    font-weight: 400;
+    font-size: clamp(2.75rem, 13.5vw, 11.5rem);
+    line-height: 0.86;
+    letter-spacing: -0.01em;
+    text-transform: none;
+    text-align: left;
+    color: var(--ink);
+    text-wrap: balance;
+}
+
+.title-line {
+    display: block;
+}
+
+.title-line--offset {
+    display: flex;
+    align-items: flex-end;
+    gap: clamp(0.85rem, 2.5vw, 2.5rem);
+    width: 100%;
+    padding-left: clamp(1.6rem, 15vw, 15rem);
+}
+
+.title-line--offset::after {
+    content: "";
+    flex: 1 1 auto;
+    min-width: 2rem;
+    height: clamp(10px, 1.5vw, 22px);
+    margin-bottom: clamp(0.4rem, 1vw, 1.05rem);
+    background: var(--alert);
+}
+
+.contact-rows {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(1.4rem, 3vw, 2.5rem);
+    min-width: 0;
+}
+
+.contact-row {
+    min-width: 0;
+}
+
+.contact-row p {
+    margin: 0;
+    padding: 0;
+}
+
+.contact-detail {
+    display: block;
+    min-width: 0;
+    text-align: left;
+}
+
+.contact-label {
+    display: block;
+    margin-bottom: clamp(0.55rem, 1.4vw, 1rem);
+    font-family: "IBM Plex Mono", "Courier New", monospace;
+    font-size: clamp(0.8rem, 1.15vw, 1rem);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
+    text-transform: none;
+    color: var(--green);
+}
+
+.contact-value {
+    display: inline-block;
+    max-width: 100%;
+    font-family: "Spectral", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    line-height: 1.04;
+    letter-spacing: -0.025em;
+    text-transform: none;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: clamp(3px, 0.5vw, 7px);
+    text-underline-offset: clamp(0.18em, 0.4vw, 0.3em);
+    overflow-wrap: anywhere;
+    transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.contact-value:focus-visible {
+    outline: 3px solid var(--alert);
+    outline-offset: 7px;
+}
+
+/* Email row */
+.contact-row--email {
+    padding-top: clamp(1.1rem, 2.2vw, 1.8rem);
+    border-top: clamp(8px, 1vw, 14px) solid var(--ink);
+}
+
+.contact-value--email {
+    font-size: clamp(1.1rem, 5.4vw, 4.75rem);
+    color: var(--ink);
+    text-decoration-color: var(--amber);
+}
+
+.contact-value--email:hover,
+.contact-value--email:focus-visible {
+    color: var(--alert);
+    text-decoration-color: var(--alert);
+}
+
+/* Phone row: offset deep-green slab with amber hard shadow */
+.contact-row--phone {
+    margin-left: clamp(0rem, 8.5vw, 8.5rem);
+    padding: clamp(1.5rem, 3.6vw, 3.1rem) clamp(1.25rem, 3.5vw, 3rem) clamp(1.65rem, 3.8vw, 3.2rem);
+    background: var(--green);
+    color: var(--paper);
+    border-top: clamp(8px, 1vw, 14px) solid var(--alert);
+    box-shadow: clamp(7px, 0.9vw, 12px) clamp(7px, 0.9vw, 12px) 0 var(--amber);
+}
+
+.contact-row--phone .contact-label {
+    color: var(--amber);
+}
+
+.contact-value--phone {
+    font-family: "Anton", Impact, "Arial Narrow", Haettenschweiler, sans-serif;
+    font-weight: 400;
+    font-size: clamp(1.7rem, 7.4vw, 5.4rem);
+    line-height: 1;
+    letter-spacing: 0.01em;
+    color: var(--paper);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-value--phone:hover,
+.contact-value--phone:focus-visible {
+    color: var(--amber);
+}
+
+.contact-value--phone:focus-visible {
+    outline-color: var(--paper);
+}
+
+/* Colophon */
+.contact-row--thanks {
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(0.8rem, 1.8vw, 1.2rem);
+    padding-top: clamp(1.1rem, 2.2vw, 1.7rem);
+    border-top: 2px solid var(--ink);
+}
+
+.contact-row--thanks::before {
+    content: "";
+    flex: 0 0 auto;
+    width: clamp(9px, 1vw, 14px);
+    height: clamp(9px, 1vw, 14px);
+    margin-top: 0.42em;
+    background: var(--alert);
+    transform: rotate(45deg);
+}
+
+.contact-colophon {
+    max-width: 48ch;
+    font-family: "Spectral", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(1.05rem, 1.9vw, 1.45rem);
+    line-height: 1.45;
+    letter-spacing: 0.005em;
+    text-align: left;
+    color: var(--ink);
+}
+
+@media (max-width: 600px) {
+    .contact-broadside {
+        gap: clamp(1.8rem, 7vw, 2.6rem);
+        padding-top: clamp(2.1rem, 9vw, 3rem);
+        padding-right: clamp(1.05rem, 4vw, 1.6rem);
+        padding-bottom: clamp(2.8rem, 11vw, 4rem);
+        padding-left: clamp(1.55rem, 5.5vw, 2.1rem);
+    }
+
+    .title-line--offset {
+        padding-left: clamp(1.35rem, 13vw, 4.5rem);
+        gap: clamp(0.6rem, 3vw, 1rem);
+    }
+
+    .contact-row--phone {
+        margin-left: 0;
+        box-shadow: 6px 6px 0 var(--amber);
+    }
+
+    .contact-rows {
+        gap: clamp(1.25rem, 5.5vw, 1.9rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-value {
+        transition: none;
+    }
+}

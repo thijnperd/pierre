@@ -1,176 +1,125 @@
 <!DOCTYPE html>
-<html>
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>P.A.P.</title>
-    <link rel="stylesheet" href="style.css" type="text/css">
-     <link rel="icon" href="./pierrelogo.png" type="image/x-icon">
+    <link rel="icon" href="./pierrelogo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./pierres.css">
 </head>
 <body>
-    <header>
-        <a href="./index.html"><img src="./pierrelogo.png" alt="P.a.P. Logo";></a>
-
-        <div class="button-container">
-            <a href="./pierres.html">
-                <div id="button1" class="button">
-                    Pierres
-                </div>
-            </a>
-
-            <a href="./lore.html">
-                <div id="button2" class="button">
-                   Lore
-                </div>
-            </a>
-
-            <a href="./contact.html">
-                <div id="button3" class="button">
-                 Contact
-                </div>
-            </a>
-        </div>  
+    <header class="site-header">
+        <a class="brand" href="./index.html"><img src="./pierrelogo.png" alt="P.a.P. Logo"></a>
+        <nav class="button-container" aria-label="Hoofdnavigatie">
+            <a class="button" href="./pierres.html" aria-current="page">Pierres</a>
+            <a class="button" href="./lore.html">Lore</a>
+            <a class="button" href="./contact.html">Contact</a>
+        </nav>
     </header>
 
-    <div id="pierre-container">
-        <div class="pierre-nonpierre">
-            <h1>
-                Alle Pierres
-            </h1>
-            <p>
-                Welkom bij het Pierre Attention Program, een initiatief gewijd aan het verstrekken van cruciale informatie over diverse pierres die mogelijk een bedreiging vormen voor onze samenleving. Het is van vitaal belang dat het publiek bekend raakt met de kenmerken van deze mysterieuze wezens om de veiligheid van onze gemeenschap te waarborgen.
-            </p>
+    <main id="main">
+        <div class="wrap archive-page">
+            <section class="archive-hero">
+                <h1>Alle Pierres</h1>
+                <p class="archive-intro">
+                    Welkom bij het Pierre Attention Program, een initiatief gewijd aan het verstrekken van cruciale informatie over diverse pierres die mogelijk een bedreiging vormen voor onze samenleving. Het is van vitaal belang dat het publiek bekend raakt met de kenmerken van deze mysterieuze wezens om de veiligheid van onze gemeenschap te waarborgen.
+                </p>
+            </section>
+
+            <section class="pierre-list">
+                <article class="pierre pierre--rood">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Rode Pierre (Kwaadaardig):</h3>
+                        <p>- Uiterlijk: Scherpe, dreigende gelaatstrekken met rode ogen vol intense woede.</p>
+                        <p>- Herkenbaar aan: Grommende lach bij het naderen van prooien.</p>
+                        <p>- Lichaamstype: Gespierd en atletisch, met een imposante gestalte die angst inboezemt.</p>
+                    </div>
+                </article>
+
+                <article class="pierre pierre--oranje">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Oranje Pierre (Kwaadaardig):</h3>
+                        <p>- Uiterlijk: Rond, boosaardig glimlachend, met kleine ogen die list verraden.</p>
+                        <p>- Herkenbaar aan: Constante hongerige blik.</p>
+                        <p>- Lichaamstype: Dik, met een buik die uitpuilt, wat het gebrek aan zelfbeheersing en gulzigheid benadrukt.</p>
+                    </div>
+                </article>
+
+                <article class="pierre pierre--geel">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Gele Pierre (Kwaadaardig):</h3>
+                        <p>- Uiterlijk: Smal en sluipend, met gele ogen die hypnotiseren.</p>
+                        <p>- Herkenbaar aan: Flitsende glimlach die slachtoffers desoriënteert.</p>
+                        <p>- Lichaamstype: Lenig en slank, waardoor hij zich geruisloos door de schaduwen kan bewegen.</p>
+                    </div>
+                </article>
+
+                <article class="pierre pierre--groen">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Groene Pierre (Goedaardig):</h3>
+                        <p>- Uiterlijk: Zachte, verleidelijke trekken met fonkelende, vriendelijke ogen.</p>
+                        <p>- Herkenbaar aan: Betoverende glimlach.</p>
+                        <p>- Lichaamstype: Sensueel gespierd, met een aantrekkelijke lichaamsbouw die vertrouwen en charme uitstraalt.</p>
+                    </div>
+                </article>
+
+                <article class="pierre pierre--blauw">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Blauwe Pierre (Kwaadaardig):</h3>
+                        <p>- Uiterlijk: Koud en ondoorgrondelijk, met blauwe ogen die diep in de ziel lijken te kijken.</p>
+                        <p>- Herkenbaar aan: Fluisterende stem die angst inboezemt.</p>
+                        <p>- Lichaamstype: Gespierd en gespierd, met een aura van onheilspellende kracht.</p>
+                    </div>
+                </article>
+
+                <article class="pierre pierre--indigo">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Indigo Pierre (Kwaadaardig):</h3>
+                        <p>- Uiterlijk: Mysterieus en sinister, met indigo ogen die een gevoel van dreiging oproepen.</p>
+                        <p>- Herkenbaar aan: Onvoorspelbare grijns.</p>
+                        <p>- Lichaamstype: Slank en flexibel, met een ongrijpbare aanwezigheid.</p>
+                    </div>
+                </article>
+
+                <article class="pierre pierre--violet">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Violet Pierre (Kwaadaardig):</h3>
+                        <p>- Uiterlijk: Sierlijk en bedrieglijk, met violet gekleurde ogen die manipulatie suggereren.</p>
+                        <p>- Herkenbaar aan: Valse tranen als lokmiddel.</p>
+                        <p>- Lichaamstype: Lenig en sierlijk, met een hypnotiserende gratie.</p>
+                    </div>
+                </article>
+
+                <article class="pierre pierre--zwart">
+                    <div class="pierre__field" aria-hidden="true"></div>
+                    <div class="pierre__body">
+                        <h3>Zwarte Pierre (g̴̗̳̀̌̈́ȅ̴̞͝v̶̠̭͊̀̄a̶̲̺̓͒a̸̧̛͑͠͝r̵̨̪͔̿ļ̸̘̹̂ï̷̥̫͖̖j̸̰̰̩͔̆͒͗k̶̳̳̄͗͘):</h3>
+                        <p>- Uiterlijk: [Data missend]</p>
+                        <p class="pierre__glitch">-̷̛̹ ̸̬̳́͂́H̷̨̪͙̎̿̕ë̷̦͙̬r̵̥̟̋k̴͇͔̲̈́͠͝è̴̢̬̥̿̾ṉ̶̆̀b̸̦̭̬̀͌͆a̴̱̱͔͆͊a̸̭͙͛̌̅r̵̙͔̻̔͝ ̸̝̲͈̅â̷͓̋͘ā̴̛͖̒n̴̳͐̾̈:̷̛̫͂͒ͅ ̸͕̄̉z̷̩͛͠͠i̷̦̲̔j̵͉͇̉͝n̷̨̜̽́ ̶̥̉g̸̪̀̐͝l̸̤̊͊͝o̶̭͂̾̅͜é̶̡͓̻̇ḯ̵̻e̵̩̯͙̓͝ń̵̼̾ḏ̶̹͙̏̽̈e̸͚̺̊ ̵̼̱́̾̀o̸̡̍͑̎g̸̪̥̽̉̚ë̷͓̞̇̈́ṋ̴̔̚</p>
+                        <p>- Lichaamstype: [???? ???????]</p>
+                    </div>
+                </article>
+            </section>
         </div>
 
-            <div class="pierre-donker">
-                <h3>
-                Rode Pierre (Kwaadaardig):
-                </h3>
-                <p>
-                - Uiterlijk: Scherpe, dreigende gelaatstrekken met rode ogen vol intense woede.
-                </p>
-                <p>
-                - Herkenbaar aan: Grommende lach bij het naderen van prooien.
-                </p>
-                <p>
-                - Lichaamstype: Gespierd en atletisch, met een imposante gestalte die angst inboezemt.
-                </p>
-                </div>
+        <section class="archive-warning">
+            <p>Wees waakzaam. Meld verdachte activiteiten onmiddellijk aan het Pierre Attention Program voor passende maatregelen. Samen kunnen we de dreiging van de pierres het hoofd bieden en een veilige omgeving voor iedereen waarborgen.</p>
+        </section>
+    </main>
 
-            <div class="pierre-licht">
-                <h3>
-                Oranje Pierre (Kwaadaardig):
-                </h3>
-                <p>
-                - Uiterlijk: Rond, boosaardig glimlachend, met kleine ogen die list verraden.
-                </p>
-                <p>
-                - Herkenbaar aan: Constante hongerige blik.
-                </p>
-                <p>
-                - Lichaamstype: Dik, met een buik die uitpuilt, wat het gebrek aan zelfbeheersing en gulzigheid benadrukt.
-                </p>
-            </div>
-
-            <div class="pierre-donker">
-                <h3>
-                Gele Pierre (Kwaadaardig):
-                </h3>
-                <p>
-                - Uiterlijk: Smal en sluipend, met gele ogen die hypnotiseren.
-                </p>
-                <p>
-                - Herkenbaar aan: Flitsende glimlach die slachtoffers desoriënteert.
-                </p>
-                <p>
-                - Lichaamstype: Lenig en slank, waardoor hij zich geruisloos door de schaduwen kan bewegen.
-                </p>
-            </div>
-            
-            <div class="pierre-licht">
-                <h3>
-                Groene Pierre (Goedaardig):
-                </h3>
-                <p>
-                - Uiterlijk: Zachte, verleidelijke trekken met fonkelende, vriendelijke ogen.
-                </p>
-                <p>
-                - Herkenbaar aan: Betoverende glimlach.
-                </p>
-                <p>
-                - Lichaamstype: Sensueel gespierd, met een aantrekkelijke lichaamsbouw die vertrouwen en charme uitstraalt.
-                </p>
-            </div>
-
-            <div class="pierre-donker">
-                <h3>
-                Blauwe Pierre (Kwaadaardig):
-                </h3>
-                <p>
-                - Uiterlijk: Koud en ondoorgrondelijk, met blauwe ogen die diep in de ziel lijken te kijken.
-                </p>
-                <p>
-                - Herkenbaar aan: Fluisterende stem die angst inboezemt.
-                </p>
-                <p>
-                - Lichaamstype: Gespierd en gespierd, met een aura van onheilspellende kracht.
-                </p>
-            </div>
-
-            <div class="pierre-licht">
-                <h3>
-                Indigo Pierre (Kwaadaardig):
-                </h3>
-                <p>
-                - Uiterlijk: Mysterieus en sinister, met indigo ogen die een gevoel van dreiging oproepen.
-                </p>
-                <p>
-                - Herkenbaar aan: Onvoorspelbare grijns.    
-                </p>
-                <p>
-                - Lichaamstype: Slank en flexibel, met een ongrijpbare aanwezigheid.
-                </p>
-            </div>
-
-            <div class="pierre-donker">
-            <h3>
-                Violet Pierre (Kwaadaardig):
-                </h3>
-                <p>
-                - Uiterlijk: Sierlijk en bedrieglijk, met violet gekleurde ogen die manipulatie suggereren.
-                </p>
-                <p>
-                - Herkenbaar aan: Valse tranen als lokmiddel.
-                </p>
-                <p>
-                - Lichaamstype: Lenig en sierlijk, met een hypnotiserende gratie.
-                </p>
-            </div>
-
-            <div class="pierre-licht">
-                <h3>
-                    Zwarte Pierre (g̴̗̳̀̌̈́ȅ̴̞͝v̶̠̭͊̀̄a̶̲̺̓͒a̸̧̛͑͠͝r̵̨̪͔̿ļ̸̘̹̂ï̷̥̫͖̖j̸̰̰̩͔̆͒͗k̶̳̳̄͗͘):
-                </h3>
-                <p>
-                    - Uiterlijk: [Data missend]
-                </p>
-                <p>
-                    -̷̛̹ ̸̬̳́͂́H̷̨̪͙̎̿̕ë̷̦͙̬r̵̥̟̋k̴͇͔̲̈́͠͝è̴̢̬̥̿̾ṉ̶̆̀b̸̦̭̬̀͌͆a̴̱̱͔͆͊a̸̭͙͛̌̅r̵̙͔̻̔͝ ̸̝̲͈̅â̷͓̋͘ā̴̛͖̒n̴̳͐̾̈:̷̛̫͂͒ͅ ̸͕̄̉z̷̩͛͠͠i̷̦̲̔j̵͉͇̉͝n̷̨̜̽́ ̶̥̉g̸̪̀̐͝l̸̤̊͊͝o̶̭͂̾̅͜é̶̡͓̻̇ḯ̵̻e̵̩̯͙̓͝ń̵̼̾ḏ̶̹͙̏̽̈e̸͚̺̊ ̵̼̱́̾̀o̸̡̍͑̎g̸̪̥̽̉̚ë̷͓̞̇̈́ṋ̴̔̚
-                </p>
-                <p>
-                    - Lichaamstype: [???? ???????]
-                </p>
-            </div>
-
-            <div class="pierre-nonpierre">
-                <p>
-                    Wees waakzaam. Meld verdachte activiteiten onmiddellijk aan het Pierre Attention Program voor passende maatregelen. Samen kunnen we de dreiging van de pierres het hoofd bieden en een veilige omgeving voor iedereen waarborgen.
-                </p>
-            </div>
-            
-    </div>
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2023 P.a.P. Alle rechten voorbehouden.</p>
     </footer>
 </body>
-</head>
 </html>

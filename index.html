@@ -1,63 +1,73 @@
 <!DOCTYPE html>
-<html>
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>P.A.P.</title>
-    <link rel="stylesheet" href="style.css" type="text/css">
-    <link rel="icon" href="./pierrelogo.png" type="image/x-icon">
+    <link rel="icon" href="./pierrelogo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" type="text/css">
+    <link rel="stylesheet" href="./home.css" type="text/css">
 </head>
 <body>
-    <header>
-        <a href="./index.html"><img src="./pierrelogo.png" alt="P.a.P. Logo";></a>
-
-        <div class="button-container">
-            <a href="./pierres.html">
-                <div id="button1" class="button">
-                    Pierres
-                </div>
-            </a>
-
-            <a href="./lore.html">
-                <div id="button2" class="button">
-                   Lore
-                </div>
-            </a>
-
-            <a href="./contact.html">
-                <div id="button3" class="button">
-                 Contact
-                </div>
-            </a>
-
-        </div>
-        
-
-        
-        </div>
+    <header class="site-header">
+        <a class="brand" href="./index.html"><img src="./pierrelogo.png" alt="P.a.P. Logo"></a>
+        <nav class="button-container" aria-label="Hoofdnavigatie">
+            <a class="button" href="./pierres.html">Pierres</a>
+            <a class="button" href="./lore.html">Lore</a>
+            <a class="button" href="./contact.html">Contact</a>
+        </nav>
     </header>
-    <div id="container">
-        <p>
-            Welkom bij het Pierre Attention Program (P.a.P.) - Uw Waakzaamheid, Onze Prioriteit.
-        </p>
-        <p>
-            Wij zijn toegewijd aan het informeren en waarschuwen van het publiek over deze geheimzinnige wezens die bekend staan als pierres, een subras van de karbonkel. Het P.a.P. is opgericht door de groene pierre, de enige vriendelijke vertegenwoordiger van zijn soort, om de mensheid te beschermen tegen de kwaadaardige intenties van zijn medepierres.
-        </p>
-        <p>
-            Pierres zijn listige goblins met de mogelijkheid om van vorm te veranderen, zichtbaar voor iedereen behalve voor hun doelwitten. Deze uitverkorenen worden door de pierres opgejaagd en moeten extra waakzaam zijn. Er bestaan diverse soorten pierres, elk gekenmerkt door een unieke kleur. Het is van cruciaal belang te begrijpen dat er slechts één pierre van elke kleur bestaat, waardoor de diversiteit aan bedreigingen wordt gemaximaliseerd. 
-        </p>
-        <p>
-            Het P.a.P. is opgezet om de samenleving bewust te maken van de aanwezigheid van pierres, zodat iedereen zijn verantwoordelijkheid kan nemen in het herkennen en rapporteren van verdachte activiteiten. Onze missie is gebaseerd op het principe dat kennis macht is, en door gezamenlijke waakzaamheid kunnen we een veiligere omgeving creëren voor allen.
-        </p>
-        <p>
-            Dankzij de inzet van het P.a.P. kunt u vertrouwen op een betrouwbare bron van informatie over pierres en hun dreigingen. Wij bieden educatieve middelen, meldingsmogelijkheden en begeleiding om u te helpen zich te wapenen tegen deze onzichtbare vijand. Samen kunnen we de pierres ontmantelen en de wereld beschermen tegen hun duistere invloeden. 
-        </p>
-        <p>
-            Let op, wees waakzaam, en samen zullen we de pierres onthullen voor wat ze werkelijk zijn. Het Pierre Attention Program staat aan uw zijde in deze strijd om veiligheid en bewustzijn.
-        </p>
-    </div>
-    <footer>
+
+    <main class="home">
+        <section class="hero">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="hero-title">
+                        <span class="hero-kicker">Welkom bij het</span>
+                        <span class="hero-name">Pierre Attention Program <span class="hero-code">(P.a.P.)</span></span>
+                        <span class="hero-tag">- Uw Waakzaamheid, Onze Prioriteit.</span>
+                    </p>
+                </div>
+                <div class="hero-rail" aria-hidden="true">
+                    <span class="rail-eye"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="brief">
+            <div class="home-wrap">
+                <p class="brief-text">Wij zijn toegewijd aan het informeren en waarschuwen van het publiek over deze geheimzinnige wezens die bekend staan als pierres, een subras van de karbonkel. Het P.a.P. is opgericht door de groene pierre, de enige vriendelijke vertegenwoordiger van zijn soort, om de mensheid te beschermen tegen de kwaadaardige intenties van zijn medepierres.</p>
+            </div>
+        </section>
+
+        <section class="species">
+            <div class="home-wrap">
+                <p class="species-text">Pierres zijn listige goblins met de mogelijkheid om van vorm te veranderen, zichtbaar voor iedereen behalve voor hun doelwitten. Deze uitverkorenen worden door de pierres opgejaagd en moeten extra waakzaam zijn. Er bestaan diverse soorten pierres, elk gekenmerkt door een unieke kleur. Het is van cruciaal belang te begrijpen dat er <strong class="species-key">slechts één pierre van elke kleur</strong> bestaat, waardoor de diversiteit aan bedreigingen wordt gemaximaliseerd.</p>
+            </div>
+        </section>
+
+        <section class="mission">
+            <div class="home-wrap">
+                <p class="mission-text">Het P.a.P. is opgezet om de samenleving bewust te maken van de aanwezigheid van pierres, zodat iedereen zijn verantwoordelijkheid kan nemen in het herkennen en rapporteren van verdachte activiteiten. Onze missie is gebaseerd op het principe dat kennis macht is, en door gezamenlijke waakzaamheid kunnen we een veiligere omgeving creëren voor allen.</p>
+                <p class="tools-text">Dankzij de inzet van het P.a.P. kunt u vertrouwen op een betrouwbare bron van informatie over pierres en hun dreigingen. Wij bieden educatieve middelen, meldingsmogelijkheden en begeleiding om u te helpen zich te wapenen tegen deze onzichtbare vijand. Samen kunnen we de pierres ontmantelen en de wereld beschermen tegen hun duistere invloeden.</p>
+            </div>
+        </section>
+
+        <section class="closing">
+            <div class="home-wrap">
+                <p class="closing-text">
+                    <span class="closing-big">Let op, wees waakzaam, en samen zullen we de pierres onthullen voor wat ze werkelijk zijn.</span>
+                    <span class="closing-small">Het Pierre Attention Program staat aan uw zijde in deze strijd om veiligheid en bewustzijn.</span>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
         <p>&copy; 2023 P.a.P. Alle rechten voorbehouden.</p>
     </footer>
 </body>
-</head>
 </html>
