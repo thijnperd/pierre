@@ -234,6 +234,28 @@
     color: var(--ink);
 }
 
+.contact-credit-link {
+    color: var(--ink);
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-color: var(--amber);
+    text-decoration-thickness: clamp(2px, 0.22vw, 3px);
+    text-underline-offset: 0.18em;
+    overflow-wrap: anywhere;
+    transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.contact-credit-link:hover,
+.contact-credit-link:focus-visible {
+    color: var(--alert);
+    text-decoration-color: var(--alert);
+}
+
+.contact-credit-link:focus-visible {
+    outline: 3px solid var(--alert);
+    outline-offset: 4px;
+}
+
 @media (max-width: 600px) {
     .contact-broadside {
         gap: clamp(1.8rem, 7vw, 2.6rem);
